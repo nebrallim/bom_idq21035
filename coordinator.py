@@ -121,7 +121,6 @@ def parse_warning_xml(xml_bytes: bytes) -> dict:
                 "area_summary": area_summary,
                 "phenomena": phenomena,
                 "advice": advice,
-                "instructions": advice,
                 "description": " ".join(forecast_parts) or area_summary,
                 "forecast": forecast_parts,
             })
